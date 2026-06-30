@@ -3,7 +3,7 @@ namespace: database
 mysql:
   image:
     repository: mysql
-    tag: "8.4.8"
+    tag: "8.4.10"
   port: 3306
   storage: 5Gi
   storageClass: longhorn
